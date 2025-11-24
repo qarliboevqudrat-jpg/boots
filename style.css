@@ -1,0 +1,33 @@
+.card{
+    background-color: orange;
+    width: 800px;
+    height: 450px;
+    position: relative;
+    top: 30px;
+    left: 100px;
+    border-radius: 20px;
+    z-index: 1;
+
+}
+.box{
+    background: #faf9f0;
+    background: linear-gradient(0deg, rgba(250, 249, 240, 1) 0%, rgba(207, 140, 77, 1) 100%);
+    width: 700px;
+    height: 300px;
+    position: absolute;
+    top: 250px;
+    left: 170px;
+    border-radius: 20px;
+    z-index: 3;
+}
+img{
+    
+    position: absolute;
+    left: 400px;
+    width: 250px;
+    top:350px;
+    z-index: 4;
+    rotate: 40deg;
+    
+}
+  
